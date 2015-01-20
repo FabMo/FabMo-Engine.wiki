@@ -125,7 +125,7 @@ As mentioned in above, a FabMo “app” is simply a collection of html and java
 
 Starting a New App
 --------------------------
-To get started, unpack the fabmo_example_app.zip file to a local directory and examine its contents.  Inside you will find:
+To get started, unpack the [example_app.zip](https://github.com/ShopBotTools/FabMo-Engine/wiki/files/example_app.zip) file to a local directory and examine its contents.  Inside you will find:
 
 index.html - this is the main page for the app, which will be the page seen when the app is launched.
 package.json - The manifest that describes the app, it’s author, source, etc.
