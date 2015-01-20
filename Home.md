@@ -1,10 +1,15 @@
-Welcome to the shopbot-example-app wiki!
+FabMo Engine Wiki
+=================
 
-TODO
+This is the home for all of the documentation for the FabMo Engine.
 
-* Improve config and status handler
-* Include configuration information for tool parameters (speeds, axis directions, etc)
-* Implement homing
-* Implement zeroing/set of tool position
-* Update API documentation
-* Pass-through with websockets 
+For App Developers
+------------------
+[FabMo Developers Guide](FabMo-Developer's-Guide)
+
+
+For Engine Developers
+---------------------
+[Source Code Documentation](http://shopbottools.github.io/FabMo-Dashboard/)
+
+[API Documentation](http://shopbottools.github.io/FabMo-Dashboard/api/index.html)
