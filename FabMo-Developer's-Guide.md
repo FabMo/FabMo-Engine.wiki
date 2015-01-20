@@ -107,7 +107,7 @@ Apps can range in functionality from a simple hole cutter to a full-featured CAD
 
 ![FabMo Home Screen](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/table-surfacer.png)
 
-**Step 2: Fill in your surfacing parameters.**  For the sake of demonstration, you may wish to choose a size that is small so that surfacing doesn't take too long.  Sensible parameters for a small surfacing operation with a handibot are shown in the image above.
+**Step 2: Fill in your surfacing parameters.**  For the sake of demonstration, you may wish to choose a size that is small so that surfacing doesn't take too long.
 
 **Step 3: Click the RESURFACE TABLE button**
 
@@ -137,6 +137,7 @@ The app we’re going to develop cuts a square.  This is not a terribly useful a
 Editing the Manifest
 The first thing to do with our new app is edit package.json, which is the manifest that describes the app.  We want to give our app a name and an author, and make sure we’ve specified any other configuration information for the app.  The contents of the package.json file are listed below:
 
+```json
 {
 "name":"Example App",
 "main":"./index.html",
@@ -147,9 +148,11 @@ The first thing to do with our new app is edit package.json, which is the manife
 "target":[],
 "website":"http://www.example.com/"
 }
+```
 
 The important parameters above are the name, the index file, and the icon file.  The index file we can safely leave alone, but the name and icon file we'll want to change to reflect the name and icon we want for our App.  We’ll also want to specify our own information for the author and website.
 
+```json
 {
 "name”:”Square Cutter",
 "main":"./index.html",
@@ -160,6 +163,7 @@ The important parameters above are the name, the index file, and the icon file. 
 "target":[],
 "website":"http://www.ryansturmer.com/"
 }
+```
 
 
 The Index Page
