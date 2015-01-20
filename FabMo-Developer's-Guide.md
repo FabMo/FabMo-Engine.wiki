@@ -65,11 +65,12 @@ If your output does not look similar, you may yet be missing some dependencies. 
 **Step 6: Tweak the engine configuration**
 The default configuration of the engine is fine in most cases, but on occasion, some adjustment needs to be made.  This is most common in the selection of the COM or serial port used by the engine.  The engine configuration lives in /opt/fabmo/config/engine.json (or c:\opt\fabmo\config\engine.json on windows) - If your engine is having difficulty connecting to the core.
 
-**Step 6: Visit the dashboard**
+**Step 7: Visit the dashboard**
 Once the engine is running, you can visit the FabMo dashboard on your local machine in a browser.  Using chrome or firefox, navigate to http://localhost:9876/ or http://0.0.0.0:9876/ on some machines.  If you changed the hosted port in your engine.json, substitute it here.  You should see the dashboard as shown below:
 
+![FabMo Home Screen](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/fabmo-home.png)
 
-Congratulations ! You have entered the world of FabMo.
+Congratulations! You have entered the world of FabMo.
 
 Navigating the Dashboard
 ====================
@@ -78,19 +79,19 @@ Overview
 --------
 The FabMo Dashboard is the "home screen" for all tool operation.  Outside of any external CAD/CAM workflow you might be using, this is where you'll operate your tool.  The home screen shows the apps that are installed.  On the left side are the major application options and built-in apps.  On the right side is the DRO (digital readout) which gives an indication of tool position, and direct control over the tool with the keyboard and mouse.  Either control pane can be collapsed to make more room for apps.  (The DRO is collapsed by default)
 
-
+![FabMo Home Screen](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/fabmo-home-labeled.png)
 
 The DRO
 -------
 The DRO (digtal readout) is located on the right hand side, and provides access to manual tool functions.  When the DRO is visible, you can drive the tool manually by clicking on the arrows, or using the keyboard arrow keys to move the tool in the X, Y and Z directions.  Control of the tool using the physical keyboard is still experimental, and may not behave predictably at all times.  In addition to the manual tool controls, there are buttons to zero out each of the axes, and indicators of each of the axes current positions.
 
-
+![FabMo Home Screen](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/dro.png)
 
 The Job Queue
 -------------
 The job queue screen shows the job queue for the tool, as well as the job history, and the progress of the current job.   The parts of the Job Queue screen are indicated below:
 
-
+![FabMo Home Screen](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/job-manager.png)
 
 Usually, jobs enter the queue as the result of running an app, but CNC data (G-code or OpenSBP files) can be also added to the queue manually by browsing for the file using the job queue screen.  This allows us to use our traditional CAD/CAM workflow as it suits us.
 
@@ -104,13 +105,15 @@ Apps can range in functionality from a simple hole cutter to a full-featured CAD
 
 **Step 1: Click the Table Surfacer app icon on the app home screen.**  It should take you to the app, which looks like this:
 
-
+![FabMo Home Screen](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/table-surfacer.png)
 
 **Step 2: Fill in your surfacing parameters.**  For the sake of demonstration, you may wish to choose a size that is small so that surfacing doesn't take too long.  Sensible parameters for a small surfacing operation with a handibot are shown in the image above.
 
 **Step 3: Click the RESURFACE TABLE button**
 
 After step 3, you should be taken to the Job queue manager automatically, and you will notice that the queue now contains a single job (assuming you had no jobs pending already)  The new job is the result of the surfacing operation we just described, and it indicates so in its title and description.
+
+![FabMo Home Screen](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/job-manager-labeled.png)
 
 Step 4: Click the "Play" button in the job queue manager.   Careful!  Once you press the play button, the current job advances and is run by the tool.  When the tool is running, new controls will appear to allow you to pause/stop the job, and to provide progress information.  When the tool is finished, the active job will be removed, and will appear in the job history.
 
@@ -183,9 +186,9 @@ index.html looks much like the start of any other web application.  In the case 
           $('#run-button').click(function(evt) {
                program = ''
                fabmoDashboard.submitJob(program, {
-                    'name' : ‘Job Name',
-                    'description' : ‘Job Description',
-                    'filename' : ‘job.nc'
+                    'name' : 'Job Name',
+                    'description' : 'Job Description',
+                    'filename' : 'job.nc'
                });
           });
 
@@ -226,9 +229,9 @@ The toolpath will be computed when the user clicks the RUN button that was provi
           $('#run-button').click(function(evt) {
                program = ''
                fabmoDashboard.submitJob(program, {
-                    'name' : ‘Job Name',
-                    'description' : ‘Job Description',
-                    'filename' : ‘job.nc'
+                    'name' : 'Job Name',
+                    'description' : 'Job Description',
+                    'filename' : 'job.nc'
                });
           });
 ```
@@ -267,9 +270,9 @@ What we’ve swept under the rug until now is how our CNC data actually gets to 
 
 ```js
      fabmoDashboard.submitJob(program, {
-          'name' : ‘Job Name',
-          'description' : ‘Job Description',
-          'filename' : ‘job.nc'
+          'name' : 'Job Name',
+          'description' : 'Job Description',
+          'filename' : 'job.nc'
      });
 ```
 
@@ -279,9 +282,9 @@ Note that in the options that we pass to submitJob, there are fields that descri
 
 ```js
      fabmoDashboard.submitJob(program, {
-          'name' : ’Square Cut',
-          'description' : ’Cut a ‘ + xsize + ‘x’ + ysize + ‘ square at location (‘ + xorigin + ‘,’ + yorigin ‘)',
-          'filename' : ’square.nc'
+          'name' : 'Square Cut',
+          'description' : 'Cut a ' + xsize + 'x' + ysize + ' square at location (' + xorigin + ',' + yorigin ')',
+          'filename' : 'square.nc'
      });
 ```
 
