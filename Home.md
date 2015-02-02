@@ -10,6 +10,6 @@ For App Developers
 
 For Engine Developers
 ---------------------
-[Source Code Documentation](http://shopbottools.github.io/FabMo-Dashboard/)
+[Source Code Documentation](http://shopbottools.github.io/FabMo-Engine/)
 
-[API Documentation](http://shopbottools.github.io/FabMo-Dashboard/api/index.html)
+[API Documentation](http://shopbottools.github.io/FabMo-Engine/api/index.html)
