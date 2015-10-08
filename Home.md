@@ -5,7 +5,7 @@ This is the home for all of the documentation for the FabMo Engine.
 
 For App Developers
 ------------------
-[FabMo Developers Guide](FabMo-Developer's-Guide)
+[FabMo Developers Guide](https://github.com/FabMo/FabMo-Engine/wiki/FabMo-Developers-Guide)
 
 
 For Engine Developers
