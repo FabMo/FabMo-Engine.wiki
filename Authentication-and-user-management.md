@@ -38,9 +38,9 @@ We will now change the Admin password. please be careful ! the admin password ca
 
 the admin account has full control over regular users (they can add, delete users, change the password of users). But you don't have to be an admin to run the tool, Actually the user 'admin' was created to give you a way to have a full control over your machine. it is like a super user. a good practice would be to create a user account for every person using the tool. this can be done by clicking the 'add a user' button :
 
-![add a user button](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/authentication/add_new_user_button.PNG)
+![add a user button](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/authentication/add_new_user_button.png)
 
-![add a user modal](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/authentication/add_new_user_modal.PNG)
+![add a user modal](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/authentication/add_new_user_modal.png)
 
 you can then log out of your machine and re-login with the new account you created :
 ![logout button](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/authentication/logout_button.PNG)
@@ -66,7 +66,7 @@ to revoke admin permission from a user you can do it by pressing the revoke butt
 - **change a user password**  
 ![change another user's password](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/authentication/change_others_password.png) 
 - **add a new user**  
-![add a new user button](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/authentication/add_new_user button.PNG)  
+![add a new user button](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/authentication/add_new_user_button.png)  
 
 ##Table of permissions
 so lets make a recap of what we seen so far :
