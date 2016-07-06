@@ -1,19 +1,21 @@
-FabMo v1.2.0 includes an authentication feature that improves the safety and security of your tool.  Tools running FabMo v1.2.0 and later are accessed with a login and password that are local to the machine.  A full user management system is provided directly on the tool to make it easy to manage access to the tool in a shared environments.
+FabMo v1.2.0 includes an authentication feature that improves the safety and security of your tool.  Tools running FabMo v1.2.0 and later are accessed with a login and password that are local to the machine.  A full user management system is provided directly on the tool to make it easy to manage access to the tool in a shared environment.
 
-note : your credentials are stored locally on your machine. It also opens the possibility to securely connect your machine to the cloud.
+>_**note** : your credentials are stored locally on your machine. It also opens the possibility to securely connect your machine to the cloud._
 
+
+#First time configuration
 Let's review all the new settings and good practices related to this new system :
 
-1/ First thing you will notice when you try to access to your tool now is that it ask you for a login/password :
+First thing you will notice when you try to access to your tool now is that it ask you for a login/password :
 
 [LOGIN SCREENSHOT]
 
 If it is the first time you have seen this screen, then the default credentials are:
 
-login : admin
-password : go2fabmo
+_**login**_ : `admin`  
+_**password**_ : `go2fabmo`
 
-note : If you recently updated your tool and you are not prompted to login, please refresh your web browser. There may have an old version still cached.
+>_**note** : If you recently updated your tool and you are not prompted to login, please refresh your web browser. There may have an old version still cached._
 
 You should then see the FabMo dashboard:
 
@@ -21,7 +23,7 @@ You should then see the FabMo dashboard:
 
 We are now going to guide you through the steps to change the default password and create a new user account.
 
-Note : It is important that your default credentials be changed.  Failing to do so will result in an insecure tool that can be accessed without your authorization!
+>_**note** : It is important that your default credentials be changed.  Failing to do so will result in an insecure tool that can be accessed without your authorization!_
 First, let's go to the configuration app : 
 
 [CONFIG APP BUTTON]
@@ -34,7 +36,6 @@ We will now change the Admin password. please be careful ! the admin password ca
 
 [CHANGE ADMIN PASSWORD FIELD]
 
-
 the admin account has full control over regular users (they can add, delete users, change the password of users). But you don't have to be an admin to run the tool, Actually the user 'admin' was created to give you a way to have a full control over your machine. it is like a super user. a good practice would be to create a user account for every person using the tool. this can be done by clicking the 'add a user' button :
 
 [add a user button]
@@ -46,29 +47,34 @@ you can then log out of your machine and re-login with the new account you creat
 
 Congratulations! You have configured your user account! If you're the only user of your machine you shouldn't worry about the admin account anymore. If you're not, please have a look at the next section as it goes more in details about how authentication and user management work.
 
-##USER SECTION
-- change my password
+##User actions
+- **change my password**  
 Every users have the ability to change their own password. To do so, go to the user management tab in the configuration an enter a new password : 
+
 [change password screenshot]
 
-##ADMIN SECTION
-The next instructions only apply to admins. if you're not an admin, but want to become one please connect with the 'admin' super user account and then proceed to the 'grant/revoke admin permissions to/from a user' section.
+##Admin actions
+>_**note** : The next instructions only apply to admins. if you're not an admin, but want to become one please connect with the 'admin' super user account and then proceed to the 'grant/revoke admin permissions to/from a user' section._
 
-- grant/revoke admin permissions to/from a user
-if you want to give a user admin privileges you can go to the user management tab in the configuration, and click the corresponding button in the table at the bottom of the page : 
-[grant admin button]
-to revoke admin permission from a user you can do it by pressing the revoke button (at the same emplacement) :
-[revoke button]
-- delete a user
-- change a user password
-- add a new user
-###table of permissions
+- **grant/revoke admin permissions to/from a user**  
+if you want to give a user admin privileges you can go to the user management tab in the configuration, and click the corresponding button in the table at the bottom of the page :  
+[grant admin button]  
+to revoke admin permission from a user you can do it by pressing the revoke button (at the same emplacement) :  
+[revoke button]  
+- **delete a user**  
+[delete button]  
+- **change a user password**  
+[change password button]  
+- **add a new user**  
+[add a new user button]  
+
+##Table of permissions
 so lets make a recap of what we seen so far :
 
 [TABLE OF PERMISSIONS]
 
-#TO GO FURTHER
-###user kick out system
+#To go further
+##User kick out system
 The FabMo software includes a full-featured user management system. 
 A FabMo tool will only accept direction from one user at the time. This is a safety feature, aimed at preventing an unauthorized user from moving a tool while another user might be working on it.
 
