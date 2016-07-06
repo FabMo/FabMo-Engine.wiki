@@ -64,7 +64,7 @@ to revoke admin permission from a user you can do it by pressing the revoke butt
 - **delete a user**  
 ![delete user](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/authentication/delete_user.png) 
 - **change a user password**  
-![change another user's password](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/authentication/change_others_password.png) 
+![change another user's password](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/authentication/change_others_password.PNG) 
 - **add a new user**  
 ![add a new user button](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/authentication/add_new_user_button.png)  
 
