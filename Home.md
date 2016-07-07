@@ -14,12 +14,13 @@ For Users
 For App Developers
 ------------------
 - [FabMo Developers Guide](https://github.com/FabMo/FabMo-Engine/wiki/FabMo-Developers-Guide)
+- [fabmo.js library documentation](http://gofabmo.org/fabmo.js/)
 
 
 For Engine Developers
 ---------------------
-- [Source Code Documentation](http://shopbottools.github.io/FabMo-Engine/)
-- [API Documentation](http://shopbottools.github.io/FabMo-Engine/api/index.html)
+- [Source Code Documentation](http://gofabmo.org/FabMo-Engine/)
+- [API Documentation](http://gofabmo.org/FabMo-Engine/api/index.html)
 
 
 FabMo Future and Vision
