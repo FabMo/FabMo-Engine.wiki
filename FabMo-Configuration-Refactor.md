@@ -1,7 +1,6 @@
-# Objective #
 The purpose of this document is to describe a restructure of the configuration tree in FabMo, an essential feature that has some issues and feature shortfalls that should be correctable without too much rip-up and restructure.
-​
-​# New Concepts #
+
+# New Concepts #
 ​Several new concepts have been described, which will be detailed below.
 ​
 ## Config Manifest ##
