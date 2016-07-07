@@ -3,6 +3,11 @@ FabMo Wiki
 
 This is the home for all of the documentation for the FabMo Platform.
 
+For Users  
+------------------
+[FabMo User Guide](https://github.com/FabMo/FabMo-Engine/wiki/FabMo-Developers-Guide)
+
+
 For App Developers
 ------------------
 [FabMo Developers Guide](https://github.com/FabMo/FabMo-Engine/wiki/FabMo-Developers-Guide)
