@@ -7,9 +7,9 @@ For Users
 ------------------
 - [Authentication and User management](https://github.com/FabMo/FabMo-Engine/wiki/Authentication-and-user-management)
 - Flashing your FabMo card (v30X/Edison)
-    - [on Windows](https://github.com/FabMo/FabMo-Engine/wiki/Flash-a-FabMo-Edison-Image-%5C-Windows)
-    - [on Mac OSX](https://github.com/FabMo/FabMo-Engine/wiki/Flash-a-FabMo-Edison-Image-%5C-MacOSX)
-    - [on Linux](https://github.com/FabMo/FabMo-Engine/wiki/Flash-a-FabMo-Edison-Image-%5C-Linux)
+    - [on Windows](https://github.com/FabMo/FabMo-Engine/wiki/Flash-a-FabMo-Edison-Image-on-Windows)
+    - [on Mac OSX](https://github.com/FabMo/FabMo-Engine/wiki/Flash-a-FabMo-Edison-Image-on-MacOSX)
+    - [on Linux](https://github.com/FabMo/FabMo-Engine/wiki/Flash-a-FabMo-Edison-Image-on-Linux)
 
 For App Developers
 ------------------
