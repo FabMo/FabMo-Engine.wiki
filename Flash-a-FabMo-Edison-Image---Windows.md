@@ -1,0 +1,45 @@
+_This document describe the steps for flashing a stock FabMo image on your machine. Please read and follow carefully the next instructions._
+
+**/!\ This Operation will erase any apps you had installed, and reinstall stock settings.**
+
+#Requirements
+What you will need to perform the update:
+
+- your FabMo card  
+[fabmo_card_picture]
+- a short micro USB type A cable (the same as almost every Smartphone/Camera/Tablet have. Smaller than 1ft/30cm would be great)  
+[usb_cable_picture]
+- a Computer Running Windows
+- the latest `1.6.0` FabMo image file available [here](https://drive.google.com/open?id=0B1st_a9HCRWJMlpBOUl1VmJqNHM)
+
+# Instructions
+1. First,If you haven't done it yet, Take out the FabMo card of your machine. Unplug your machine from the power , and open the electronic enclosure.
+  Remove the controller card from the interface board, and unplug the ribbon cable, and the USB cables.  
+[PICTURE]
+
+2. Your card should now looks like that :  
+[PICTURE]
+
+3. plug your short USB cable into the controller card port labelled "OTG"  
+[PICTURE]
+
+4.** DO NOT PLUG INTO YOUR COMPUTER YET !** Wait until we tell you to do so.
+
+5. Make sure you downloaded the FabMo image mentionned in the Requirement section on top of this post.
+
+6. Unzip the FabMo image  
+[PICTURE]
+
+7. Go to the folder named "toFlash_Win"
+
+8. double click the "flash.bat" file. a black window should appear and display theses information :  
+[PICTURE]
+
+9. Now plug the FabMo Card into your computer. The script will automatically find your card and flash it. It should start displaying the process of the flash. the operation can take up to 5 minutes. the window will automatically close at the end of the process.  
+[PICTURE]
+
+10. When It's done please wait two minutes for the tool to reconfigure itself.  
+
+11. Unplug your Card and put it back in your machine.
+
+**Well done !** you're all set up !
