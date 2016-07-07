@@ -6,9 +6,10 @@ _This document describe the steps for flashing a stock FabMo image on your machi
 What you will need to perform the update:
 
 - your FabMo card  
-[fabmo_card_picture]
+![fabmo_card](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/fabmo_card.jpg)
 - a short micro USB type A cable (the same as almost every Smartphone/Camera/Tablet have. Smaller than 1ft/30cm would be great)  
-[usb_cable_picture]
+![usb_cable1](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/usb_cable1.jpg)
+![usb_cable2](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/usb_cable2.jpg)
 - a Computer Running Windows
 - the latest `1.6.0` FabMo image file available [here](https://drive.google.com/open?id=0B1st_a9HCRWJMlpBOUl1VmJqNHM)
 
