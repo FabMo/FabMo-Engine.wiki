@@ -1,7 +1,7 @@
-FabMo Engine Wiki
+FabMo Wiki
 =================
 
-This is the home for all of the documentation for the FabMo Engine.
+This is the home for all of the documentation for the FabMo Platform.
 
 For App Developers
 ------------------
