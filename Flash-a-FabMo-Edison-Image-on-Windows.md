@@ -43,7 +43,7 @@ What you will need to perform the update:
 9. Now plug the FabMo Card into your computer. The script will automatically find your card and flash it. It should start displaying the process of the flash.  
 ![console_flashing](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/console_flashing.png)  
 The operation can take up to 5 minutes. the window will display a success message at the end of the process:   
-![console_flashing](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/console_flashing.png)
+![console_done](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/console_done.png)
 
 10. When It's done please wait two minutes for the tool to reconfigure itself.  
 
