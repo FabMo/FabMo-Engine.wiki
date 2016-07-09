@@ -16,13 +16,13 @@ What you will need to perform the update:
 # Instructions
 1. First,If you haven't done it yet, Take out the FabMo card of your machine. Unplug your machine from the power , and open the electronic enclosure.
   Remove the controller card from the interface board, and unplug the ribbon cable, and the USB cables.  
-[PICTURE]
+![fabmo_card_assembled](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/fabmo_card_assembled.jpg)
 
 2. Your card should now looks like that :  
-[PICTURE]
+![fabmo_card](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/fabmo_card.jpg)  
 
 3. plug your short USB cable into the controller card port labelled "OTG"  
-[PICTURE]
+![otg_plug](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/otg_plug.jpg)  
 
 4.** DO NOT PLUG INTO YOUR COMPUTER YET !** Wait until we tell you to do so.
 
@@ -41,6 +41,6 @@ What you will need to perform the update:
 
 10. When It's done please wait two minutes for the tool to reconfigure itself.  
 
-11. Unplug your Card and put it back in your machine.
+11. Unplug your Card, plug the ribon cable and usb cables back and put it back in your machine.
 
 **Well done !** you're all set up !
