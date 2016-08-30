@@ -5,7 +5,16 @@ The purpose of this document is to describe a restructure of the configuration t
 ​
 ## Config Manifest ##
 ​The configuration will be described in a manifest, which will replace the current default configuration files.  The manifest will be structured the same way that the current configuration is structured, but leaf nodes will describe the configuration entries more completely, providing fields such as name, description, validation info, default value, visibility to the user, and permission class (for a future, as-yet-to-be-described permissions system) - Not clear whether the manifest should be a single file for the whole tree, or be composed of fragments that are assembled, but in the case of dynamic components like runtimes and drivers, there needs to be at least a part of the tree that allows for dynamic fragment loading.
-​
+
+## Manifest Concepts ##
+Configuration manifests can be complex for a number of reasons, listed below:
+ 1. Default values can vary depending on context.  Example: The control/data port for the G2 driver "default" values are best chosen on a platform by platform basis.  A configuration manifest that says the default control port is `COM3` is missing the opportunity to make that port `/dev/ttyACM0` on a linux host, etc.  A method, therefore for specifying a way of generating default values in situations where that is appropriate (without making it cumbersome to define fixed values elsewhere) should be used.
+ 1. A similar argument can be made for defining ranges.  The ranges of some configuration entries are fixed, and some are dynamic.  The position of a limit switch, for instance, can be anywhere that's within the bounds of the table's physical limits.  The tables physical limits might be yet another configuration entry, so a system is needed whereby a configuration manifest entry can either refer to other configuration entries, or more probably, leave limit checking to a handler written for that purpose (to allow for maximum flexibility in specifying complex relationships between entries) - here again, we don't want to require a limit checking function for every single entry, especially those that could otherwise be satisfied by simple bounds checks, but provide an opportunity to do custom checking, only where appropriate.
+ 1. Some configuration entries will provoke activity on the system, for instance, a change of preferred units will change unit settings in the driver, runtimes, etc.  There needs to be a way to specify these handlers in a way that is clear and concise, (or to omit them if no action is necessary after a change)
+ 1. If configuration entry order provokes activity on the system to commit the changes, then there's a possibility that the order of application matters, too.  The manifest should be order-preserving, so that if a collection of configuration entries is provided that the order in which those entries are applied is well defined.
+ 1. There needs to be a way to overlay manifests with changes based on vendor default configuration values.  An example of this is the machine configuration which might have different table size defaults, toolhead configuration, etc based on different models of tools.
+
+
 Some manifest leaf node entries:
  * name (key)
  * defaultValue
