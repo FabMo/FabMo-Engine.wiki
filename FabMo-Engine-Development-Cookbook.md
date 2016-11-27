@@ -18,7 +18,7 @@ You can skip this section if you aren't developing for the updater.
   * `mount -w -o remount /`
   * `cd /fabmo`
   * `rm -rf ./updater`
-  * `git clone https://github.com/fabmo/updater ./updater`
+  * `git clone https://github.com/fabmo/fabmo-updater ./updater`
   * `cd ./updater`
 * Install updater dependencies
   * `npm install`
@@ -34,7 +34,7 @@ You can skip this section if you aren't developing for the updater.
   * `mount -w -o remount /`
   * `cd /fabmo`
   * `rm -rf ./engine`
-  * `git clone https://github.com/fabmo/engine ./engine`
+  * `git clone https://github.com/fabmo/fabmo-engine ./engine`
   * `cd ./engine`
 * Intall engine dependencies
   * `npm install`
