@@ -39,6 +39,7 @@ You can skip this section if you aren't developing for the updater.
 * Intall engine dependencies
   * `npm install`
   * (Lots of time passes)
+  * If you're not going to run the engine with `npm run dev` then you want to run webpack: `webpack -p` - you must have webpack installed globally (`npm install -g webpack`) for this to work.
 * Create an install token so auto-factory-reset does not reclaim the tool on the next reboot
   * `touch ./install_token`
 * Flush and re-lock disk partition
