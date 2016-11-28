@@ -37,6 +37,7 @@ You can skip this section if you aren't developing for the updater.
   * `git clone https://github.com/fabmo/fabmo-engine ./engine`
   * `cd ./engine`
 * Intall engine dependencies
+  * Install webpack globally: `npm install -g webpack` (only if you have a webpack build)
   * `npm install`
   * (Lots of time passes)
   * If you're not going to run the engine with `npm run dev` then you want to run webpack: `webpack -p` - you must have webpack installed globally (`npm install -g webpack`) for this to work.
