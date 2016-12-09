@@ -5,7 +5,7 @@ _This document describe the steps for flashing a stock FabMo image on your machi
 #Requirements
 What you will need to perform the update:
 - a Computer Running Linux (it has been tested on Ubuntu)
-- the latest **`1.6.0`** FabMo image file available **[here](https://drive.google.com/open?id=0B1st_a9HCRWJMlpBOUl1VmJqNHM)**
+- the latest **`1.8.0`** FabMo image file available **[here](https://drive.google.com/open?id=0B5EYGMtFm907YllWVkJIUTkyTEU)**
 - your FabMo card  
 ![fabmo_card](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/fabmo_card.jpg)
 - a short micro USB type A cable (the same as almost every Smartphone/Camera/Tablet have. Smaller than 1ft/30cm would be great)  
