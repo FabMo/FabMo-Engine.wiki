@@ -23,7 +23,7 @@ What you will need to perform the update:
 3. plug your short USB cable into the controller card port labelled "OTG"  
 ![otg_plug](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/otg_plug.jpg)  
 
-_**/!\** if this is the first time you are flashing the image on your computer, you need to install the drivers. to do so, just plug the usb cable on your computer, wait a minute, and remove it. you can now continue this tutorial._
+_**/!\** if this is the first time you are flashing the image on your computer, you need to install the drivers. to do so, download the driver [HERE](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe), install it and plug the usb cable on your computer, wait a minute, and remove it. you can now continue this tutorial._
 
 4. **DO NOT PLUG INTO YOUR COMPUTER YET !** Wait until we tell you to do so.
 
