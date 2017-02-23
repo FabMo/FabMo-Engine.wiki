@@ -45,7 +45,7 @@ http://fabmo.github.io/fabmo.js provides a list of demo apps, but doesn't link d
  * [Example App](http://github.com/FabMo/fabmo-example-app) - A simple example
  * [Touch and Go](http://github.com/FabMo/fabmo-touchandgo-app) - Point-and-click tool navigation
  * [Hole Cutter](http://github.com/FabMo/fabmo-holecutter-app) - A simple parametric job
- * [Terrainman] - More complex parametric job with some third party libraries
+ * [Terrainman](http://github.com/FabMo/fabmo-terrainman-app) - More complex parametric job with some third party libraries
 
 ## Resources
 Below is a list of resources for app developers. It's a bit of a smattering, but may provide useful information if you're trying to get your head around how to bring your app online.
