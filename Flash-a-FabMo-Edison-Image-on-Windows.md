@@ -15,7 +15,7 @@ What you will need to perform the update:
 # Instructions
 1. First,If you haven't done it yet, Take out the FabMo card of your machine. Unplug your machine from the power , and open the electronic enclosure.
   Remove the controller card from the interface board, and unplug the ribbon cable, and the USB cables.  
-![fabmo_card_assembled](https://drive.google.com/file/d/0B5S7sMQs5whAbVZaQlRKUTdlTTg/view?usp=drive_link&resourcekey=0-NgPTOeW6D_4iLR6WPWLLLw)
+![fabmo_card_assembled](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/fabmo_card_assembled.jpg)
 
 2. Your card should now looks like that :  
 ![fabmo_card](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/fabmo_card.jpg)  
