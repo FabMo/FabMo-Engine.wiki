@@ -13,7 +13,7 @@ What you will need to perform the update:
 ![usb_cable2](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/usb_cable2.jpg)
 
 # Instructions
-1. First,If you haven't done it yet, Take out the FabMo card of your machine. Unplug your machine from the power , and open the electronic enclosure.
+1. First, If you haven't done it yet, Take out the FabMo card of your machine. Unplug your machine from the power , and open the electronic enclosure.
   Remove the controller card from the interface board, and unplug the ribbon cable, and the USB cables.  
 ![fabmo_card_assembled](https://github.com/ShopBotTools/FabMo-Engine/wiki/images/image_flashing/fabmo_card_assembled.jpg)
 
